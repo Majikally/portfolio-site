@@ -1,0 +1,99 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio page for Max Gzym's level design projects">
+    <meta name="keywords" content="Portfolio, Michigan, level design, game design, Unreal Engine 5, game development">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alatsi&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Max Gzym Portfolio</title>
+    <link rel="icon" type="image/png" href="images/portfoliotaskbar.png">
+</head>
+<body>
+    <header>
+        <a id="logo" href="index.html"><img src="images/portfoliotaskbar.png" alt="Max Logo"></a>
+
+        <nav id="menu" class="wayfinder">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a>
+                    <ul>
+                         <li><a href="dj.html">The Dead Jay</a></li>
+                        <li><a href="plateau.html">The Great Plateau</a></li>
+                        <li><a href="volatile.html">Volatile</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+                <li><input id="theme-toggle" onclick="clickOMatic();" type="image" src="images/MoonIcon.png" alt="Switch to light mode"></li>
+            </ul>
+        </nav>
+    </header>
+  
+  <article class="card">
+                <section id="thegreatplateau" class="heading">
+                    <h3>The Great Plateau, but it's Minecraft Parkour</h3>
+                    <!-- 
+                    <a><img src="gifs/greatplateau/botwmaingif.gif" alt="The Great Plateau Gif"></a> 
+                    -->
+                    <video-player>
+                         <video-skin style="--media-controls-before-start: visible;">
+                            <youtube-video src="https://www.youtube.com/watch?v=b9GRZBpmmq4"></youtube-video>
+                         </video-skin>
+                    </video-player>    
+                </section>
+                <section class="body">
+                    <h4>Project Overview</h4>
+                    <p>This map is a recreation of the Great Plateau from The Legend of Zelda: Breath of the Wild, but done through the unique movement mechanics of Minecraft. It combines the open-ended and puzzle elements of the original game and its own movement-based twist!</p>
+                    <p>This project is the culmination of many level design principles I've learned over time, but it still taught me the important process of creating an entire, finished product from start to finish.</p>
+                    <ul>
+                        <li><strong>Dev Time:</strong> 7 month</li>
+                        <li><strong>Role:</strong> Mostly solo, aside from design and some tech roles</li>
+                        <li><strong>Goals:</strong> Player freedom, engaging puzzles, indirect learning</li>
+                    </ul>
+                </section>
+                <section class="body">
+                    <h4>Research and Analysis</h4>
+                    <p>Before blocking out the terrain and shrines, it was important that I did an analysis of Breath of the Wild's world and puzzle design to understand its core design ideas so I could accurately recreate it. In my analysis, I noticed two central ideas: <strong>visible points of interest</strong> and <strong>freedom of choice.</strong></p>
+                    <p>Points of Interest: On the Great Plateau, there are always at least two points of interest visible from any other point of interest. This provided players with a clear goal whenever they finished their current one.</p>
+                    <p>Freedom: The mechanics of Breath of the Wild allow for almost unlimited freedom of approach, and the design of the Great Plateau reflects this. Any path a player chooses when heading towards their goal is allowed, providing an almost infinite number of possibilities when traveling between goals.</p>
+                </section>
+                <section class="body">
+                    <h4>Open-World Implementation</h4>
+                    <p>Using what I learned, I translated the design philosophy into Minecraft's unique movement mechanics. With the main mechanics centered around movement, I needed to find a way for players to have freedom of choice while also garnering a sense of progression throughout the map.</p>
+                    <p>My idea was to have the entire map accessible from the start, but traversal would be difficult without further progression. Once you get more abilities from shrines across the map, more solutions to obstacles would open up.</p>
+                    <p>Furthermore, to make players feel that their abilities are contributing to progression, I wanted a higher concentration of ability-specific solutions near their respective shrines. For example, right after finishing the Trident Shrine, there are more opportunities to use your Trident to pass obstacles. I created a map that helped me decide where these concentrated areas should be.</p>
+                </section>
+                <section class="body">
+                    <h4>Puzzle Design</h4>
+                    <p>The first 4 shrines in Breath of the Wild follow the design pillar of <strong>experiential</strong> learning, allowing players to learn about their abilities in an unobtrusive way. However, because these shrines served as the tutorial for the game, they are basic and short. My map only focused on the Great Plateau, and I wanted to provide a more holistic experience; therefore, alongside experiential learning, another design pillar I included was <strong>mastery of mechanics.</strong></p>
+                    <p>To achieve this, every shrine needed to be executed such that the player feels they learned something, while also fully understanding their abilities; a difficult task, to say the least. Therefore, my goal for each shrine was to include 3 "trials" that explore a mechanic unique to the shrine's main ability, with each puzzle in the trial getting progressively harder to give the player a sense of mastery. The last level of each trial would be the "ultimate" test.</p>
+                    <p>I used Google Docs to organize my ideas and plan trials before going to the blockout process. If I needed extra clarity, I would sometimes make very quick sketches of possible mechanics in Google Drawings.</p>
+                </section>
+                <section class="body">
+                    <h4>Blockouts</h4>
+                    <p>Once the trials, level count, and overall tone of the shrine were decided, I made rough blockouts of each shrine. These helped me gauge level flow, balance, and how well I achieved mechanical mastery over the course of the shrine. </p>
+                    <p>There were times where mechanics I had come up with felt unpleasant, or I couldn't work with the scale. These issues would often send me back to the planning phase, but they helped me learn what could and couldn't be achieved with the limitations I was presented with.</p>
+                    <p>These blockouts also allowed me to gather playtesters before committing to decoration.</p>
+                </section>
+                <section class="body">
+                    <h4>Playtesting and Refinement</h4>
+                    <p>When it comes to my playtesting process, I'm very strict and like to treat it as though I'm conducting research. Before playtesting begins, I always write standardized instructions and post-playtest questions to ensure the results aren't biased. This was important to ensure the feedback I received was consistent and helpful for refinement.</p>
+                    <h5>Examples of Playtest Questions:</h5>
+                    <ul>
+                        <li>Did you find it confusing to learn or come to understand the main mechanic?</li>
+                        <li>Did the difficulty naturally progress? Did every level feel a bit more challenging than the last? If not, which levels do you think broke this cycle?</li>
+                        <li>Did the experience drag on too long? At any point did you want to move on to a new trial?</li>
+                        <li>Would you play more levels if the idea was expanded upon?</li>
+                    </ul>
+                    <p>For both the open-world spaces and puzzles, the main piece of feedback (and my main concern) was about the balancing. Certain levels felt harder than the rest, or some cliffs felt too hard to climb. To address the issue, I would set aside a day or two and focus on only balancing, making nerfs/buffs as needed.</p>
+                </section>
+            </article>
+    <script src="mrd-smoothscroller.js"></script>
+    <script src="utilities.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.4.0/video.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.4.0/media/youtube-video.js"></script>
+</body>
+</html>

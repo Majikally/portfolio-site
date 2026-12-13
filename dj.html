@@ -1,0 +1,95 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio page for Max Gzym's level design projects">
+    <meta name="keywords" content="Portfolio, Michigan, level design, game design, Unreal Engine 5, game development">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alatsi&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Max Gzym Portfolio</title>
+    <link rel="icon" type="image/png" href="images/portfoliotaskbar.png">
+</head>
+<body>
+    <header>
+        <a id="logo" href="index.html"><img src="images/portfoliotaskbar.png" alt="Max Logo"></a>
+
+        <nav id="menu" class="wayfinder">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a>
+                    <ul>
+                         <li><a href="dj.html">The Dead Jay</a></li>
+                        <li><a href="plateau.html">The Great Plateau</a></li>
+                        <li><a href="volatile.html">Volatile</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact">Contact</a></li>
+                <li><input id="theme-toggle" onclick="clickOMatic();" type="image" src="images/MoonIcon.png" alt="Switch to light mode"></li>
+            </ul>
+        </nav>
+    </header>
+ 
+ 
+
+            <article id="deadjay" class="card">
+                <section class="heading">
+                    <h3>The Dead Jay</h3> 
+                    <a><img src="gifs/deadjay/MainPageGif.gif" alt="The Dead Jay Gif"></a>
+                </section>
+                <section class="body">
+                    <h4>Project Overview</h4>
+                    <p>The DeadJay is a level inspired by Hitman 3's Berlin mission. This level concept has the ultimate goal of eliminating the DJ performing at a nightclub built in an abandoned Cold War facility. To avoid detection, the player's first goal is to turn off the power by reaching 3 radomes across the map and turning off their power supply.</p>
+                    <ul>
+                        <li><strong>Dev Time:</strong> 1 month</li>
+                        <li><strong>Role:</strong> Everything</li>
+                        <li><strong>Goals:</strong> Stealth design, interconnectability, verticality, choice</li>
+                        <li><strong>Engine:</strong> Unreal Engine 5</li>
+                    </ul>
+                </section>
+                <section class="body">
+                    <h4>Research</h4>
+                    <p>Much like how the Hitman team researches possible locations, I went online to search up what abandoned nuclear power plants/Cold War facilities looked like and how I could adapt those features into a stealth mission.</p>
+                    <p>I took notes in a Google Document, posting several reference images of exteriors, interiors, and atmospheres that correlated with the mysterious, abandoned facility setting. I also noted all possible locations I found in these references that I could include in the map, ensuring that I had no shortage of interesting rooms or buildings (repetition of assets or ideas might make the level feel stale or boring!)</p>
+                    <h5>Examples of noted locations:</h5>
+                    <ul>
+                        <li>Main DJ booth and Dance Floor</li>
+                        <li>Basketball Court</li>
+                        <li>Rooftop Firepits</li>
+                        <li>Security Building</li>
+                        <li>Outside Restaraunt</li>
+                    </ul>
+                </section>
+            
+                <section class="body">
+                    <h4>Ideation and Sketch</h4>
+                    <p>Once the research was done, I had to narrow down possible location ideas based on several important factors that related to key level design principles. I asked myself these questions to help:</p>
+                    <ul>
+                        <li>What locations provide interesting gameplay opportunities?</li>
+                        <li>What are some possible points of interest?</li>
+                        <li>Can these locations be easily gamified? (flow well, less cluter)</li>
+                    </ul>
+                    <p>Once I had an understanding of what locations worked well, I began to do a top-down sketch of the level in Figma. The main goal of the sketch was not only to pin down locations I had decided upon, but also to achieve one of my design pillars: <strong>interconnectability</strong>. I wanted one objective to flow seamlessly to the next while also providing the player with interesting opportunities along the way.</p>
+                    <p>This proved to be challenging, as the player could choose which radomes to tackle first. This meant that every possible order of radomes needed to have a similar level of intrigue. </p>
+                </section>
+                <section class="body">
+                    <h4>Scaling and Inital Blockout</h4>
+                    <p>Using the sketch I made, I began to find the right scale for the level. I pasted the sketch into Unreal so that I could fine-tune the measurements in relation to the controllable character. Scale was one of the hardest things for me to grasp, as I knew that for 3rd-person levels to flow well and seem less claustrophobic, rooms and buildings are typically given more room.</p>
+                    <p>What helped me most in this process was to find real-life measurements of objects or places I had on the level. For example, there's a basketball court on the level, which was key in helping me line up my sketch to the desired size.</p>
+                    <p>Overall, this first blockout was meant to test the flow and interconnectability of buildings without having done the interiors yet. I made changes based on my own playtests, one being that I decided to connect the Security Building and the main DJ building to give players another traversal option.</p>
+                </section>
+            <section class="body">
+                    <h4>Final Blockout</h4>
+                    <p>The goal of the final blockout was to finish the interiors and add in possible assets/colors so that an environment artist could easily follow along with my vision. Colors also helped give players a sense of direction: red stops signs signified areas the player wasn't allowed in, and yellow crates were used to show potential obstacles or crouching spaces.</p>
+                    <p>I also did a small amount of visual scripting with blueprints to simulate what it felt like for the DJ room to lose all of its lighting once all 3 radomes had been reached. One small touch I added to make that experience even better was to add a "backup light" that would only illuminate the DJ. This would make him as visible as possible and would make for an easy sniper/pistol kill.</p>
+                    <p>Overall, for one of the first projects I've built in Unreal, the end product turned out better than I imagined. However, there are still a lot of things I would improve, notably lighting and a better interior scale.</p>
+                </section>
+            </article>
+    <script src="mrd-smoothscroller.js"></script>
+    <script src="utilities.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.4.0/video.js"></script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/@videojs/cdn@10.4.0/media/youtube-video.js"></script>
+</body>
+</html>

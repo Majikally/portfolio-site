@@ -18,7 +18,6 @@
 
         <nav id="menu" class="wayfinder">
             <ul>
-                <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a>
                     <ul>
                         <li><a href="dj.html">The Dead Jay</a></li>
@@ -26,6 +25,7 @@
                         <li><a href="volatile.html">Volatile</a></li>
                     </ul>
                 </li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li><input id="theme-toggle" onclick="clickOMatic();" type="image" src="images/MoonIcon.png" alt="Switch to light mode"></li>
             </ul>
@@ -46,9 +46,9 @@
                     <h3>The Dead Jay</h3> 
                     <a><img src="gifs/deadjay/MainPageGif.gif" alt="The Dead Jay Gif"></a>
                 </section>
-                <button id="cardbutton">Go to project</button>
+                <button class="cardbutton">Go to project</button>
                 <script>
-                    document.getElementById("cardbutton").addEventListener("click", function() {
+                    document.getElementsByClassName("cardbutton")[0].addEventListener("click", function() {
                         window.location.href = "dj.html";
                     });
                 </script>
@@ -62,9 +62,9 @@
                     <h3>The Great Plateau</h3>
                     <a><img src="gifs/greatplateau/botwmaingif.gif" alt="The Great Plateau Gif"></a>
                 </section>
-                <button id="cardbutton">Go to project</button>
+                <button class="cardbutton">Go to project</button>
                 <script>
-                    document.getElementById("cardbutton").addEventListener("click", function() {
+                    document.getElementsByClassName("cardbutton")[1].addEventListener("click", function() {
                         window.location.href = "plateau.html";
                     });
                 </script>
@@ -73,15 +73,21 @@
                 </section>
             </article>
 
-            </article>
 
             <article id="mi330level" class="card">
                 <section class="heading">
                 <h3>MI330 Level</h3>
                 </section>
-                <aside>
-                    <p>This project is not currently started, but I will be going all out on it and should be ready in time for the final deployment of this site.</p>
-                </aside>
+                <a><img src="gifs/mi330level/mi330levelgif.gif" alt="MI330 Level Gif"></a>
+                <button class="cardbutton">Go to project</button>
+                <script>
+                    document.getElementsByClassName("cardbutton")[2].addEventListener("click", function() {
+                        window.location.href = "volatile.html";
+                    });
+                </script>
+                <section class="body">
+                    <p>Volatile Desert is a level set in a dehydrated village, plucked of its water supply by the company Volitware. The focus of this project was environmental storytelling and creating an immersive experience for the player.</p>
+                </section>
             </article>
         </section>
 

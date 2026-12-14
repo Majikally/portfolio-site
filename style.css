@@ -8,7 +8,9 @@
     --body-card-bg: #315B50;
     --link: #72eaff;
     --link-hover: #279aa5;
-    --strong: #1226BA;
+    --strong: #D5C2A1;
+    --button: #D5C2A1;
+    --button-hover: #a19174;
     
     --inverse-bg: #FEE9E1;
     --inverse-card-bg: #292f3d;
@@ -284,7 +286,7 @@ strong {
     border-style: solid;
 }
 
-#cardbutton {
+.cardbutton {
     display: block;
     margin: 0 auto 1rem auto;
     margin-top: 2rem;
@@ -299,7 +301,7 @@ strong {
     font-weight: bold;
 }
 
-#cardbutton:hover{
+.cardbutton:hover{
     display: block;
     margin: 0 auto 1rem auto;
     margin-top: 2rem;
@@ -325,11 +327,81 @@ section .body:hover {
      transform: scale(1.01);
 }
 
-/*AI Prompt used to help me further design my header and nav section: 
+/* -------- Used for project tabs ------------ */
+
+section.rightimage {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: auto;
+    gap: 1rem;
+    align-items: center;
+    margin: 20px;
+    font: 22px 'Inter Tight', sans-serif;
+    line-height: 1.5;
+    padding: 1rem;
+}
+
+section.rightimage img {
+    width: 100%;
+    height: 50%;
+}
+
+section.rightimage .rightimage-image {
+    text-align: center;
+}
+
+section.centerimages {
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    font: 22px 'Inter Tight', sans-serif;
+    line-height: 1.5;
+}
+
+section.centerimages ul {
+    color: var(--strong);
+    margin: 20px;
+    padding: 10px;
+    font: bold 22px 'Inter Tight', sans-serif;
+    list-style-type: none;
+}
+
+section.centerimages .centerimages-image {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    gap: 1rem;
+    width: 100%;
+    align-items: center;
+}
+
+/* needed some assistance to get the gifs inside the columns, AI helped me with this prompt:
+
+for my .centerimages-image section, i want to have 4 images (or an autofit of images) to all display on the same row, equal in height and width. currently i have them there, but they're overlapping with each other and not fitting inside their given column.
+*/
+
+section.centerimages .centerimages-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+section.captionimage {
+    text-align: center;
+    margin: 20px;
+    padding: 10px;
+    font: 18px 'Inter Tight', sans-serif;
+    line-height: 1.5;
+}
+
+section.captionimage img {
+    width: 75%;
+    height: auto;
+}
+
+/*AI Prompt used to help me further design my header and nav section:
 
 I would like to have my header display as a grid, such that my img logo is on the far left, taking up 1/3 of the screen, and my nav bar is on the right, taking up 2/3 of the screen. I also want the items in my nav bar to be spread across a thin bar, not per line down a wide box.*/
-
-
 
 nav a {
      color: var(--header-text);

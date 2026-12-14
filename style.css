@@ -1,7 +1,7 @@
 :root {
     --primary-bg: #172E2B;
     --card-bg: #315B50;
-    --header-bg: rgb(16, 37, 33);
+    --header-bg: rgba(16, 37, 33, 0.8);
     --primary-text: #E9E6DC;
     --secondary-text: white;
     --header-text: #A9C3B2;
@@ -12,17 +12,19 @@
     --button: #D5C2A1;
     --button-hover: #a19174;
     
-    --inverse-bg: #FEE9E1;
-    --inverse-card-bg: #292f3d;
-    --inverse-header-bg: #8fe388;
-    --inverse-primary-text: white;
-    --inverse-header-text: black;
-    --inverse-secondary-text: black;
-    --inverse-body-card-bg: #364057;
-    --page-margin: 35px; 
-    --inverse-link: #1524ff;
-    --inverse-link-hover: #000dc5;
-    --inverse-strong: #29f1f1;
+    --inverse-bg: #F3F5EF;
+    --inverse-card-bg: #DCE8DF;
+    --inverse-header-bg: rgba(199, 220, 203, 0.8);
+    --inverse-primary-text: #203A35;
+    --inverse-secondary-text: #40564D;
+    --inverse-header-text: #172E2B;
+    --inverse-body-card-bg: #E8EEE7;
+    --page-margin: 35px;
+    --inverse-link: #176B70;
+    --inverse-link-hover: #0F4F53;
+    --inverse-strong: #A76543;
+    --inverse-button: #315B50;
+    --inverse-button-hover: #23463D;
 }
 
 /* 
@@ -125,7 +127,7 @@ the gif can just be a placeholder for now.
     box-sizing: border-box;
     margin: 0;
     padding: 2rem var(--page-margin);
-    background: url("gifs/deadjay/MainPageGif.gif") center / cover no-repeat;
+    background: url("gifs/mainheadergif.gif") center / cover no-repeat;
     border-bottom: 5px solid black;
 }
 
@@ -134,7 +136,7 @@ the gif can just be a placeholder for now.
     font-size: 65px;
     text-align: center;
     color: var(--secondary-text);
-    background: rgba(16, 37, 33, 0.8);
+    background: var(--header-bg);
     border-radius: 30px;
     border-style: solid;
     border-color: black;
@@ -150,7 +152,7 @@ the gif can just be a placeholder for now.
     margin: 30px auto;
     padding: 10px;
     text-align: center;
-    background: rgba(16, 37, 33, 0.8);
+    background: var(--header-bg);
     border-radius: 30px;
     border-style: solid;
     border-color: black;

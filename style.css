@@ -158,6 +158,7 @@ the gif can just be a placeholder for now.
     border-color: black;
     border-width: 5px;
     color: var(--secondary-text);
+    line-height: 1.5;
     font-size: 30px
 }
 
@@ -165,6 +166,8 @@ the gif can just be a placeholder for now.
     color: var(--secondary-text);
     margin-left: var(--page-margin);
     margin-right: var(--page-margin);
+    font-size: 20px;
+    line-height: 1.5;
 }
 
 #projects > article {
